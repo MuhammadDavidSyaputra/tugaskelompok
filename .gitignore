@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+# model checkpoints / large binaries
+outputs/models/**/*.keras
+outputs/models/**/*.h5
+outputs/models/**/*.joblib
+experiments/logs/*.log
+# LaTeX build artefacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+# third-party article PDFs (licence: keep local, do not redistribute)
+research/articles/*.pdf
+s44163-024-00204-6.pdf
+LSTM-GRU.pdf
